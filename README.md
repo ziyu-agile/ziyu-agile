@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Linyun 👋
+# Hi, I'm Ziyu 👋
 
 **AI Engineer · RAG & Agent Systems · Production Backend Builder**
 
@@ -28,11 +28,11 @@
 
 | Project | Domain | Highlights |
 | :--- | :---: | :--- |
-| **[⚖️ Swiss Legal Grounded Graph-RAG](https://github.com/linyun-agile/llm-agentic-legal-information-retrieval)** | `RAG · Graph IR` | Two-stage hybrid retrieval + bidirectional citation graph across **2.65M** multilingual legal docs (**Kaggle Private LB `0.13169`**, **4×** precedent Recall@10). |
-| **[🚀 Base AI Server](https://github.com/linyun-agile/base-ai-server)** | `AI Backend · SaaS` | Production async **FastAPI** scaffold with multi-LLM SSE streaming (OpenAI / Gemini / Qwen), DDD modules, Redis write-behind sessions, **Taskiq** workers & **OpenTelemetry** tracing. |
-| **[📰 Daily AI Insights](https://github.com/linyun-agile/daily-report)** | `Agent Skill · Automation` | Skill-driven (`SKILL.md` / OpenClaw-ready) AI trend radar aggregating **5 official sources** with deep agentic enrichment & Jinja2 HTML/PDF **Resend** delivery. |
-| **[🧠 Semantic-Enhanced Two-Tower RecSys](https://github.com/linyun-agile/Advanced-Semantic-Enhanced-Recommendation-System)** | `PyTorch · RecSys` | **Zero-ID cold-start** deep recommendation engine combining offline LLM review topic profiling with asymmetric PyTorch Two-Tower encoders. |
-| **[⚡ Neon Math Stack](https://github.com/linyun-agile/neon-math-stack)** | `🏆 Vibe Coding` | Award-winning cyberpunk HTML5 puzzle game fusing Tetris, Match-3, and mental arithmetic with **100% solvability guarantee** & V2 event-driven ES6 engine. |
+| **[⚖️ Swiss Legal Grounded Graph-RAG](https://github.com/ziyu-agile/llm-agentic-legal-information-retrieval)** | `RAG · Graph IR` | Two-stage hybrid retrieval + bidirectional citation graph across **2.65M** multilingual legal docs (**Kaggle Private LB `0.13169`**, **4×** precedent Recall@10). |
+| **[🚀 Base AI Server](https://github.com/ziyu-agile/base-ai-server)** | `AI Backend · SaaS` | Production async **FastAPI** scaffold with multi-LLM SSE streaming (OpenAI / Gemini / Qwen), DDD modules, Redis write-behind sessions, **Taskiq** workers & **OpenTelemetry** tracing. |
+| **[📰 Daily AI Insights](https://github.com/ziyu-agile/daily-report)** | `Agent Skill · Automation` | Skill-driven (`SKILL.md` / OpenClaw-ready) AI trend radar aggregating **5 official sources** with deep agentic enrichment & Jinja2 HTML/PDF **Resend** delivery. |
+| **[🧠 Semantic-Enhanced Two-Tower RecSys](https://github.com/ziyu-agile/Advanced-Semantic-Enhanced-Recommendation-System)** | `PyTorch · RecSys` | **Zero-ID cold-start** deep recommendation engine combining offline LLM review topic profiling with asymmetric PyTorch Two-Tower encoders. |
+| **[⚡ Neon Math Stack](https://github.com/ziyu-agile/neon-math-stack)** | `🏆 Vibe Coding` | Award-winning cyberpunk HTML5 puzzle game fusing Tetris, Match-3, and mental arithmetic with **100% solvability guarantee** & V2 event-driven ES6 engine. |
 
 ---
 
