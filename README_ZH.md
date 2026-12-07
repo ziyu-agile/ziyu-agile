@@ -4,8 +4,6 @@
 
 **AI 工程师 · RAG 与 Agent 系统 · 生产级后端架构**
 
-🎓 **清华大学** 管理学硕士 · **北京大学** 数据科学与大数据技术
-
 [![English](https://img.shields.io/badge/Lang-English-007ec6?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/语言-简体中文-2ea44f?style=flat-square)](./README_ZH.md)
 
@@ -15,6 +13,15 @@
 [![Vibe Coding](https://img.shields.io/badge/🏆%20Vibe%20Coding-获奖开发者-f59e0b?style=for-the-badge)](#精选项目)
 
 </div>
+
+---
+
+### 🧑‍💻 关于我
+
+- 🎓 **北京大学** — 数据科学与大数据技术
+- 🎓 **清华大学** — 管理学硕士
+- 💼 曾就职于 **讯兔**、**字节跳动**
+- 🚀 **连续创业者** — 曾创办 2 家创业公司，其中一个项目完成 **500 万融资**
 
 ---
 
