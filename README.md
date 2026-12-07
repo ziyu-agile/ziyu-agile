@@ -4,6 +4,8 @@
 
 **AI Engineer · RAG & Agent Systems · Production Backend Builder**
 
+🎓 Master in Management, **Tsinghua University** · Data Science & Big Data Technology, **Peking University**
+
 [![English](https://img.shields.io/badge/Lang-English-2ea44f?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/语言-简体中文-007ec6?style=flat-square)](./README_ZH.md)
 

@@ -4,6 +4,8 @@
 
 **AI 工程师 · RAG 与 Agent 系统 · 生产级后端架构**
 
+🎓 **清华大学** 管理学硕士 · **北京大学** 数据科学与大数据技术
+
 [![English](https://img.shields.io/badge/Lang-English-007ec6?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/语言-简体中文-2ea44f?style=flat-square)](./README_ZH.md)
 
